@@ -1,8 +1,7 @@
 # Hi there, I'm Breno Martinusso! 👋
 
-I'm a Brazilian software engineer with a passion to solve complex technical challenges while spearheading impactful change.
-
-Since 2001, I have adeptly mastered a diverse range of technologies and programming languages.
+Software Engineer with 20+ years of experience.
+I focus on architecture, scale and technical leadership.
 
 ## 💻 Skills & Proficiency
 
